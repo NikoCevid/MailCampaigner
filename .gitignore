@@ -1,0 +1,11 @@
+node_modules/
+dist/
+client/dist/
+.env
+*.db
+*.db-shm
+*.db-wal
+server/data/
+server/secrets/
+.claude/settings.local.json
+desktop.ini
